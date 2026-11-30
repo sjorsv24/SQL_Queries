@@ -1,4 +1,4 @@
--- Schema en Volume creeeren zodat de tabellen aangemaakt kunnen worden
+-- Schema en Volume creeeren zodat de tabellen aangemaakt kunnen worden in Databricks
 
 CREATE SCHEMA IF NOT EXISTS workspace.personeel;
 CREATE VOLUME IF NOT EXISTS workspace.personeel.bronbestanden;
