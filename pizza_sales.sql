@@ -1,3 +1,4 @@
+-- Openbare Dataset Maven, pizza sales) van een fictieve pizza winkel
 -- SQL queries waarin veel joins voorkomen
 
 --which pizzas are sold the most?
