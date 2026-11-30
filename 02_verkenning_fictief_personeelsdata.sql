@@ -1,4 +1,4 @@
--- Verkenning van ruwe data, fictieve personeels data van een fictieve overheidsinstelling
+-- Verkenning van ruwe data, fictieve personeels data van een fictieve overheidsinstelling in Databricks
 
 -- 1.Tabel Mutaties
 SELECT *
